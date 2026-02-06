@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Issue Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "issuepilot_triage_agent",
+      "type": "Agent",
+      "label": "IssuePilot Triage Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698599e87551cb7920ffe929"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Triage Report Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "issuepilot_triage_agent"
+    },
+    {
+      "source": "issuepilot_triage_agent",
+      "target": "output_node"
+    }
+  ]
+}

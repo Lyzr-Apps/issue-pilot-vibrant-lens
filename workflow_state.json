@@ -1,0 +1,14 @@
+{
+  "workflow_name": "IssuePilot AI",
+  "pattern": "single_agent",
+  "agents": [
+    {
+      "name": "IssuePilot Triage Agent",
+      "agent_id": "698599e87551cb7920ffe929",
+      "role": "GitHub Issue Triage and Debug Analysis Specialist",
+      "node_id": "issuepilot_triage_agent"
+    }
+  ],
+  "created_at": "2026-02-06T00:00:00.000Z",
+  "status": "active"
+}
